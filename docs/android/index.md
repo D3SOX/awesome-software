@@ -107,7 +107,7 @@ apps:
   Weather:
     Breezy Weather:
       source: https://github.com/breezy-weather/breezy-weather
-      f-droid: https://github.com/breezy-weather/fdroid-repo/blob/main/README.md
+      f-droid: https://github.com/breezy-weather/fdroid-repo
       apk: https://github.com/breezy-weather/breezy-weather/releases
 
     Forecastie:
