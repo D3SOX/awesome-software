@@ -12,7 +12,7 @@
   },
   "devDependencies": {
     "@fontsource-variable/archivo": "5.3.0",
-    "lucide-static": "1.84.0",
+    "lucide-static": "1.85.0",
     "simple-icons": "16.39.0",
     "vitepress": "^1.6.4",
     "vue": "^3.5.46"
