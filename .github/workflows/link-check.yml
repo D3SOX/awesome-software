@@ -25,9 +25,12 @@ jobs:
         with:
           # Many download sites block bots with 403/429, so those don't count as broken.
           # Retries back off from 10s so brief outages (e.g. GitHub 503s) don't count either.
+          # Some self-hosted forges (e.g. code.briarproject.org) take 20-30s to respond,
+          # longer than lychee's 20s default timeout.
           args: >-
             --no-progress
             --max-concurrency 8
+            --timeout 60
             --max-retries 4
             --retry-wait-time 10
             --accept '200..=299,403,429'
