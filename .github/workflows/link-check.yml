@@ -25,6 +25,8 @@ jobs:
         with:
           # Many download sites block bots with 403/429, so those don't count as broken.
           # Retries back off from 10s so brief outages (e.g. GitHub 503s) don't count either.
+          # Slow hosts (e.g. gnu.org) still time out from CI runners now and then, so
+          # timeouts don't count as broken; dead hosts fail DNS or the connection instead.
           # Some self-hosted forges (e.g. code.briarproject.org) take 20-30s to respond,
           # longer than lychee's 20s default timeout.
           args: >-
@@ -33,6 +35,7 @@ jobs:
             --timeout 60
             --max-retries 4
             --retry-wait-time 10
+            --accept-timeouts
             --accept '200..=299,403,429'
             --user-agent 'Mozilla/5.0 (X11; Linux x86_64; rv:140.0) Gecko/20100101 Firefox/140.0'
             'docs/**/*.txt'
