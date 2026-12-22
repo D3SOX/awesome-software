@@ -1,9 +1,15 @@
 ---
 apps:
   Browser:
-    Cromite:
-      source: https://github.com/uazo/cromite
-      apk: https://github.com/uazo/cromite/releases
+    Titanium Browser:
+      source: https://github.com/jqssun/android-titanium-browser
+      google play: https://play.google.com/store/apps/details?id=io.github.jqssun.helium
+      apk: https://github.com/jqssun/android-titanium-browser/releases
+      forks:
+        Titanium Browser (D3SOX):
+          purpose: My fork with some fixes that annoyed me
+          source: https://github.com/D3SOX/android-titanium-browser
+          apk: https://github.com/D3SOX/android-titanium-browser/releases
 
     Firefox:
       website: http://www.mozilla.com/mobile/
