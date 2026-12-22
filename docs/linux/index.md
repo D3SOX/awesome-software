@@ -68,7 +68,7 @@ apps:
       source: https://gitlab.gnome.org/World/pika-backup/
 
     Déjà Dup:
-      website: https://wiki.gnome.org/Apps/DejaDup
+      website: https://apps.gnome.org/DejaDup/
       source: https://gitlab.gnome.org/World/deja-dup
 
   Gaming Device Config:

@@ -16,7 +16,7 @@ apps:
       source: https://github.com/mozilla-firefox/firefox
       f-droid: https://f-droid.org/packages/org.mozilla.fennec_fdroid/
       google play: https://play.google.com/store/apps/details?id=org.mozilla.firefox
-      apk: https://download.mozilla.org/?product=fennec-latest&os=android&lang=multi
+      apk: https://archive.mozilla.org/pub/fenix/releases/
 
     DuckDuckGo Privacy Browser:
       website: https://duckduckgo.com/app
@@ -510,9 +510,9 @@ apps:
 
   Terminal:
     Termux:
-      website: https://termux.com/
+      website: https://termux.dev/en/
       source: https://github.com/termux/termux-app
-      f-droid: https://f-droid.org/repository/browse/?fdid=com.termux
+      f-droid: https://f-droid.org/packages/com.termux/
       google play: https://play.google.com/store/apps/details?id=com.termux
 ---
 
