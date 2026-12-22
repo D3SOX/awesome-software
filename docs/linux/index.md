@@ -48,6 +48,11 @@ apps:
       purpose: Animations for opening and closing windows
       source: https://github.com/Schneegans/Burn-My-Windows
 
+    Smart Video Wallpaper Reborn:
+      purpose: Videos as desktop and lock screen wallpaper
+      website: https://store.kde.org/p/2139746
+      source: https://github.com/luisbocanegra/plasma-smart-video-wallpaper-reborn
+
   Remote Desktop Client:
     Remmina:
       website: https://remmina.org/
@@ -85,6 +90,13 @@ apps:
     CoreCtrl:
       source: https://gitlab.com/corectrl/corectrl
 
+  GPU Monitoring:
+    nvtop:
+      source: https://github.com/Syllo/nvtop
+
+    amdgpu_top:
+      source: https://github.com/Umio-Yasuno/amdgpu_top
+
   AirPlay server:
     UxPlay:
       source: https://github.com/FDH2/UxPlay
@@ -97,6 +109,11 @@ apps:
       website: https://apps.kde.org/filelight/
       source: https://invent.kde.org/utilities/filelight
 
+  Package Manager:
+    paru:
+      purpose: AUR helper for Arch Linux
+      source: https://github.com/Morganamilo/paru
+
   App Management:
     Gear Lever:
       website: https://gearlever.mijorus.it/
@@ -105,6 +122,11 @@ apps:
     Warehouse:
       website: https://flathub.org/en/apps/io.github.flattool.Warehouse
       source: https://github.com/flattool/warehouse
+
+  Containers:
+    Pods:
+      purpose: Manage Podman containers
+      source: https://github.com/marhkb/pods
 
   Media Player:
     Haruna:

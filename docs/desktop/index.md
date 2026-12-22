@@ -35,6 +35,34 @@ apps:
       source: https://github.com/gorhill/uBlock
       download: https://github.com/gorhill/uBlock/#installation
 
+  Browser Extensions:
+    SponsorBlock:
+      purpose: Skip sponsor segments in YouTube videos
+      website: https://sponsor.ajay.app/
+      source: https://github.com/ajayyy/SponsorBlock
+
+    DeArrow:
+      purpose: Better titles and thumbnails on YouTube
+      website: https://dearrow.ajay.app/
+      source: https://github.com/ajayyy/DeArrow
+
+    Dark Reader:
+      purpose: Dark mode for every website
+      website: https://darkreader.org/
+      source: https://github.com/darkreader/darkreader
+
+    Violentmonkey:
+      purpose: Userscript manager
+      website: https://violentmonkey.github.io/
+      source: https://github.com/violentmonkey/violentmonkey
+      download: https://violentmonkey.github.io/get-it/
+
+    LibRedirect:
+      purpose: Redirect popular sites to privacy-friendly frontends
+      website: https://libredirect.codeberg.page/
+      source: https://github.com/libredirect/browser_extension
+      download: https://github.com/libredirect/browser_extension/releases
+
   Password Manager:
     Bitwarden:
       website: https://bitwarden.com/
@@ -45,6 +73,19 @@ apps:
       website: https://keepassxc.org/
       source: https://github.com/keepassxreboot/keepassxc
       download: https://keepassxc.org/download/
+
+  Encryption:
+    Cryptomator:
+      purpose: Encrypt files in cloud storage
+      website: https://cryptomator.org/
+      source: https://github.com/cryptomator/cryptomator
+      download: https://cryptomator.org/downloads/
+
+    VeraCrypt:
+      purpose: Encrypt disks and containers
+      website: https://veracrypt.jp/
+      source: https://github.com/veracrypt/VeraCrypt
+      download: https://veracrypt.jp/en/Downloads.html
 
   Messenger:
     Signal:
@@ -83,6 +124,27 @@ apps:
       source: https://github.com/laurent22/joplin
       download: https://joplinapp.org/#desktop-applications
 
+  Advanced Text Editor:
+    Kate:
+      website: https://kate-editor.org/
+      source: https://invent.kde.org/utilities/kate
+      download: https://kate-editor.org/get-it/
+
+    Zed:
+      website: https://zed.dev/
+      source: https://github.com/zed-industries/zed
+      download: https://zed.dev/download
+
+    VSCodium:
+      website: https://vscodium.com/
+      source: https://github.com/VSCodium/vscodium
+      download: https://github.com/VSCodium/vscodium/releases
+
+    Geany:
+      website: https://www.geany.org
+      source: https://github.com/geany/geany
+      download: https://www.geany.org/download/releases/
+
   RSS reader:
     Fluent Reader:
       website: https://hyliu.me/fluent-reader/
@@ -107,6 +169,11 @@ apps:
       source: https://github.com/rustdesk/rustdesk
       download: https://github.com/rustdesk/rustdesk/releases
 
+  Keyboard and Mouse Sharing:
+    Deskflow:
+      source: https://github.com/deskflow/deskflow
+      download: https://github.com/deskflow/deskflow/releases
+
   Firewall:
     Portmaster:
       website: https://safing.io/
@@ -118,6 +185,18 @@ apps:
       website: https://www.qbittorrent.org/
       source: https://github.com/qbittorrent/qBittorrent
       download: https://www.qbittorrent.org/download
+
+  Video Downloader:
+    Parabolic:
+      website: https://nickvision.org/parabolic.html
+      source: https://github.com/NickvisionApps/Parabolic
+      download: https://github.com/NickvisionApps/Parabolic/releases
+
+  Bootable USB Creator:
+    Ventoy:
+      website: https://www.ventoy.net/
+      source: https://github.com/ventoy/Ventoy
+      download: https://www.ventoy.net/en/download.html
 
   Video Editor:
     Kdenlive:
@@ -140,6 +219,25 @@ apps:
     Ludusavi:
       source: https://github.com/mtkennerly/ludusavi
       download: https://github.com/mtkennerly/ludusavi/releases
+
+    Nyrna:
+      purpose: Suspend games and apps
+      website: https://nyrna.merritt.codes/
+      source: https://github.com/Merrit/nyrna
+      download: https://nyrna.merritt.codes/download
+
+  Game Streaming:
+    Sunshine:
+      purpose: Host that streams games from your PC
+      website: https://sunshine.lizardbyte.dev/
+      source: https://github.com/SunshineStream/Sunshine
+      download: https://github.com/SunshineStream/Sunshine/releases
+
+    Moonlight:
+      purpose: Client to play games streamed by Sunshine
+      website: https://moonlight-stream.org/
+      source: https://github.com/moonlight-stream/moonlight-qt
+      download: https://github.com/moonlight-stream/moonlight-qt/releases
 
   Gaming Device Config:
     OpenTabletDriver:
@@ -264,6 +362,16 @@ apps:
       source: https://github.com/xournalpp/xournalpp
       download: https://xournalpp.github.io/installation/
 
+    PdfCraft:
+      website: https://getartcraft.com/apps/pdfcraft
+      source: https://github.com/storytold/pdfcraft
+      download: https://github.com/storytold/pdfcraft/releases
+
+  Text Recognition:
+    gImageReader:
+      source: https://github.com/manisandro/gImageReader
+      download: https://github.com/manisandro/gImageReader/releases
+
   Office Suite:
     LibreOffice:
       website: https://www.libreoffice.org/
@@ -281,26 +389,65 @@ apps:
       source: https://github.com/HeidiSQL/HeidiSQL
       download: https://www.heidisql.com/download.php
 
-  Advanced Text Editor:
-    Kate:
-      website: https://kate-editor.org/
-      source: https://invent.kde.org/utilities/kate
-      download: https://kate-editor.org/get-it/
+  Terminal Tools:
+    btop:
+      purpose: System monitor
+      source: https://github.com/aristocratos/btop
+      download: https://github.com/aristocratos/btop#installation
 
-    Zed:
-      website: https://zed.dev/
-      source: https://github.com/zed-industries/zed
-      download: https://zed.dev/download
+    fastfetch:
+      purpose: Show system information
+      source: https://github.com/fastfetch-cli/fastfetch
+      download: https://github.com/fastfetch-cli/fastfetch#installation
 
-    VSCodium:
-      website: https://vscodium.com/
-      source: https://github.com/VSCodium/vscodium
-      download: https://github.com/VSCodium/vscodium/releases
+    eza:
+      purpose: Modern ls
+      website: https://eza.rocks/
+      source: https://github.com/eza-community/eza
+      download: https://github.com/eza-community/eza/blob/main/INSTALL.md
 
-    Geany:
-      website: https://www.geany.org
-      source: https://github.com/geany/geany
-      download: https://www.geany.org/download/releases/
+    bat:
+      purpose: cat with syntax highlighting
+      source: https://github.com/sharkdp/bat
+      download: https://github.com/sharkdp/bat#installation
+
+    fd:
+      purpose: Simpler and faster find
+      source: https://github.com/sharkdp/fd
+      download: https://github.com/sharkdp/fd#installation
+
+    fzf:
+      purpose: Fuzzy finder
+      website: https://junegunn.github.io/fzf/
+      source: https://github.com/junegunn/fzf
+      download: https://junegunn.github.io/fzf/installation/
+
+    duf:
+      purpose: Show disk usage and free space
+      source: https://github.com/muesli/duf
+      download: https://github.com/muesli/duf#installation
+
+    yt-dlp:
+      purpose: Download videos and audio
+      source: https://github.com/yt-dlp/yt-dlp
+      download: https://github.com/yt-dlp/yt-dlp/wiki/Installation
+
+    Neovim:
+      purpose: Text editor based on Vim
+      website: https://neovim.io/
+      source: https://github.com/neovim/neovim
+      download: https://neovim.io/doc/install/
+
+    Oh My Posh:
+      purpose: Customizable shell prompt
+      website: https://ohmyposh.dev/
+      source: https://github.com/JanDeDobbeleer/oh-my-posh
+      download: https://ohmyposh.dev/docs/
+
+    Topgrade:
+      purpose: Update everything with one command
+      source: https://github.com/topgrade-rs/topgrade
+      download: https://github.com/topgrade-rs/topgrade#installation
 ---
 
 # Cross-platform desktop

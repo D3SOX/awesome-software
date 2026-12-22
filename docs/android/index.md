@@ -440,12 +440,6 @@ apps:
       website: https://www.swiftbackup.app/
       google play: https://play.google.com/store/apps/details?id=org.swiftapps.swiftbackup
 
-  Wallpapers:
-    Aurora Walls:
-      source: https://gitlab.com/AuroraOSS/AuroraWallpapers
-      telegram: https://t.me/AuroraOfficial
-      apk: https://gitlab.com/AuroraOSS/AuroraWallpapers/-/releases
-
   RSS reader:
     Feeder:
       source: https://github.com/spacecowboy/Feeder

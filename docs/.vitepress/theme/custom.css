@@ -823,6 +823,8 @@
     grid-template-columns: minmax(0, max-content) 1fr;
     gap: 6px 8px;
     align-items: center;
+    /* Cards in a row are equally tall; keep the spare height below the content */
+    align-content: start;
 }
 
 .app-body {
