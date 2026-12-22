@@ -61,12 +61,6 @@ apps:
       f-droid: https://f-droid.org/packages/org.adaway/
       apk: https://github.com/AdAway/AdAway/releases
 
-  AdBlocker non-root, VPN-based:
-    Blokada:
-      website: https://blokada.org/
-      source: https://github.com/blokadaorg/blokada
-      apk: https://go.blokada.org/apk4
-
   Messenger:
     Signal:
       website: https://signal.org/
@@ -92,6 +86,12 @@ apps:
       source: https://github.com/threema-ch/threema-android
       f-droid: https://f-droid.org/packages/ch.threema.app.libre/
       google play: https://play.google.com/store/apps/details?id=ch.threema.app
+
+  Calendar:
+    Etar:
+      source: https://github.com/Etar-Group/Etar-Calendar
+      f-droid: https://f-droid.org/packages/ws.xsoh.etar/
+      google play: https://play.google.com/store/apps/details?id=ws.xsoh.etar
 
   Calendar and contacts sync:
     DAVx⁵:
@@ -121,11 +121,6 @@ apps:
       source: https://gitlab.com/Atharok/BarcodeScanner
       f-droid: https://f-droid.org/packages/com.atharok.barcodescanner/
       google play: https://play.google.com/store/apps/details?id=com.atharok.barcodescanner
-
-    QR & Barcode Scanner:
-      source: https://github.com/dmitriy-ilchenko/QrAndBarcodeScanner
-      f-droid: https://www.f-droid.org/packages/com.example.barcodescanner/
-      apk: https://github.com/dmitriy-ilchenko/QrAndBarcodeScanner/releases
 
     Binary Eye:
       source: https://github.com/markusfisch/BinaryEye
@@ -198,12 +193,6 @@ apps:
       source: https://github.com/RetroMusicPlayer/RetroMusicPlayer
       google play: https://play.google.com/store/apps/details?id=code.name.monkey.retromusic
       apk: https://github.com/h4h13/RetroMusicPlayer/releases
-      forks:
-        Metro:
-          purpose: Fork with premium features and without Google libraries
-          source: https://github.com/MuntashirAkon/Metro
-          f-droid: https://f-droid.org/packages/io.github.muntashirakon.Music/
-          apk: https://github.com/MuntashirAkon/Metro/releases
 
     Phonograph Plus:
       source: https://github.com/chr56/Phonograph_Plus
@@ -242,6 +231,14 @@ apps:
       source: https://github.com/rkkr/simple-keyboard
       f-droid: https://f-droid.org/packages/rkr.simplekeyboard.inputmethod/
       google play: https://play.google.com/store/apps/details?id=rkr.simplekeyboard.inputmethod
+
+  Button Remapping:
+    Key Mapper:
+      website: https://keymapper.app/
+      source: https://github.com/keymapperorg/KeyMapper
+      f-droid: https://f-droid.org/packages/io.github.sds100.keymapper/
+      apk: https://github.com/keymapperorg/KeyMapper/releases
+      google play: https://play.google.com/store/apps/details?id=io.github.sds100.keymapper
 
   Note-taking:
     Notesnook:
@@ -285,6 +282,14 @@ apps:
       source: https://github.com/zhanghai/MaterialFiles
       f-droid: https://f-droid.org/packages/me.zhanghai.android.files/
       google play: https://play.google.com/store/apps/details?id=me.zhanghai.android.files
+
+  Storage Cleaner:
+    SD Maid SE:
+      website: https://sdmse.darken.eu/
+      source: https://github.com/d4rken-org/sdmaid-se
+      f-droid: https://f-droid.org/packages/eu.darken.sdmse/
+      apk: https://github.com/d4rken-org/sdmaid-se/releases
+      google play: https://play.google.com/store/apps/details?id=eu.darken.sdmse
 
   Sync to PC:
     KDE Connect:
@@ -425,6 +430,12 @@ apps:
       f-droid: https://f-droid.org/packages/com.machiav3lli.backup/
       apk: https://github.com/NeoApplications/Neo-Backup/releases
 
+    DataBackup:
+      website: https://databackupofficial.github.io/
+      source: https://github.com/XayahSuSuSu/Android-DataBackup
+      f-droid: https://f-droid.org/packages/com.xayah.databackup.foss/
+      apk: https://github.com/XayahSuSuSu/Android-DataBackup/releases
+
     Swift Backup:
       website: https://www.swiftbackup.app/
       google play: https://play.google.com/store/apps/details?id=org.swiftapps.swiftbackup
@@ -455,11 +466,12 @@ apps:
       f-droid: https://f-droid.org/packages/info.dvkr.screenstream/
       google play: https://play.google.com/store/apps/details?id=info.dvkr.screenstream
 
-  Download Manager:
-    Download Navi:
-      source: https://github.com/TachibanaGeneralLaboratories/download-navi
-      f-droid: https://f-droid.org/packages/com.tachibana.downloader/
-      apk: https://github.com/TachibanaGeneralLaboratories/download-navi/releases
+  Video Downloader:
+    YTDLnis:
+      website: https://ytdlnis.org/
+      source: https://github.com/deniscerri/ytdlnis
+      f-droid: https://f-droid.org/packages/com.deniscerri.ytdl/
+      apk: https://github.com/deniscerri/ytdlnis/releases
 
   PDF Reader:
     Secure PDF Viewer:

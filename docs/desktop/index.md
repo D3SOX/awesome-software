@@ -52,6 +52,16 @@ apps:
       source: https://github.com/signalapp/Signal-Desktop
       download: https://signal.org/download/
 
+    Ferdium:
+      website: https://ferdium.org/
+      source: https://github.com/ferdium/ferdium-app
+      download: https://ferdium.org/download
+
+    Fluxer:
+      website: https://fluxer.com/
+      source: https://github.com/fluxerapp/fluxer
+      download: https://fluxer.com/download
+
   Note-taking:
     Notesnook:
       website: https://notesnook.com/
@@ -72,6 +82,12 @@ apps:
       website: https://joplinapp.org/
       source: https://github.com/laurent22/joplin
       download: https://joplinapp.org/#desktop-applications
+
+  RSS reader:
+    Fluent Reader:
+      website: https://hyliu.me/fluent-reader/
+      source: https://github.com/yang991178/fluent-reader
+      download: https://github.com/yang991178/fluent-reader/releases
 
   Sync to PC:
     KDE Connect:
@@ -120,6 +136,11 @@ apps:
       source: https://github.com/PrismLauncher/PrismLauncher
       download: https://prismlauncher.org/download/
 
+  Gaming Tools:
+    Ludusavi:
+      source: https://github.com/mtkennerly/ludusavi
+      download: https://github.com/mtkennerly/ludusavi/releases
+
   Gaming Device Config:
     OpenTabletDriver:
       website: https://opentabletdriver.net/
@@ -149,6 +170,11 @@ apps:
       website: https://obsproject.com/
       source: https://github.com/obsproject/obs-studio
       download: https://obsproject.com/download
+
+    Recordly:
+      website: https://recordly.dev/
+      source: https://github.com/webadderallorg/Recordly
+      download: https://recordly.dev/downloads
 
   Media Player:
     SMPlayer:
@@ -200,6 +226,17 @@ apps:
       source: https://github.com/nomacs/nomacs
       download: https://github.com/nomacs/nomacs/releases
 
+  Image and Video Tools:
+    Upscayl:
+      website: https://upscayl.org/
+      source: https://github.com/upscayl/upscayl
+      download: https://upscayl.org/download
+
+    Converseen:
+      website: https://converseen.fasterland.net/
+      source: https://github.com/Faster3ck/Converseen
+      download: https://converseen.fasterland.net/download/
+
   Archive Manager:
     PeaZip:
       website: https://peazip.github.io/
@@ -221,6 +258,11 @@ apps:
       website: https://scarpetta.eu/pdfmixtool/
       source: https://gitlab.com/scarpetta/pdfmixtool
       download: https://scarpetta.eu/pdfmixtool/#download
+
+    Xournal++:
+      website: https://xournalpp.github.io/
+      source: https://github.com/xournalpp/xournalpp
+      download: https://xournalpp.github.io/installation/
 
   Office Suite:
     LibreOffice:

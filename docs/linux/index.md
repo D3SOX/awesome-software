@@ -29,6 +29,25 @@ apps:
       website: https://apps.kde.org/spectacle/
       source: https://invent.kde.org/plasma/spectacle
 
+  KDE Plasma:
+    Panel Colorizer:
+      purpose: Customize the look of Plasma panels
+      website: https://store.kde.org/p/2130967
+      source: https://github.com/luisbocanegra/plasma-panel-colorizer
+
+    PlasMusic Toolbar:
+      purpose: Show and control the current song in a panel
+      website: https://store.kde.org/p/2128143
+      source: https://github.com/ccatterina/plasmusic-toolbar
+
+    Better Blur DX:
+      purpose: Blur effect that can be forced on any window
+      source: https://github.com/xarblu/kwin-effects-better-blur-dx
+
+    Burn My Windows:
+      purpose: Animations for opening and closing windows
+      source: https://github.com/Schneegans/Burn-My-Windows
+
   Remote Desktop Client:
     Remmina:
       website: https://remmina.org/
@@ -96,6 +115,11 @@ apps:
     Nevumi:
       website: https://nevumi.app/
       source: https://github.com/D3SOX/Nevumi
+
+  Song Recognition:
+    SongRec:
+      website: https://songrec.fossplant.re/
+      source: https://github.com/marin-m/SongRec
 ---
 
 # Linux

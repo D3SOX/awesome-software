@@ -46,7 +46,6 @@ const linkFields = {
     apk: { text: 'APK', icon: 'android' },
     sidestore: { text: 'SideStore', icon: 'download' },
     telegram: { text: 'Telegram', icon: 'telegram' },
-    repo: { text: 'Jailbreak repo', icon: 'package' },
     download: { text: 'Download', icon: 'download' },
 } satisfies Record<string, { text: string; icon: IconName }>;
 

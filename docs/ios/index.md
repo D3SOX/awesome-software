@@ -11,11 +11,6 @@ apps:
       source: https://github.com/duckduckgo/apple-browsers
       app store: https://apps.apple.com/app/duckduckgo-privacy-browser/id663592361
 
-  AdBlocker:
-    Adblock Fast:
-      source: https://github.com/rocketshipapps/adblockfast
-      app store: https://apps.apple.com/app/adblock-fast/id1032930802
-
   Email Client:
     Tuta Mail:
       website: https://tuta.com/
@@ -105,91 +100,15 @@ apps:
       app store: https://apps.apple.com/app/osmand-maps-travel-navigate/id934850257
 
   2FA app:
-    Ravio:
-      website: https://raivo-otp.com/
-      source: https://github.com/raivo-otp/ios-application
-      app store: https://apps.apple.com/app/raivo-otp/id1459042137
-
     Tofu:
       website: https://www.tofuauth.com/
       source: https://github.com/calleluks/Tofu
       app store: https://apps.apple.com/app/tofu-authenticator/id1082229305
 
-    Authenticator:
-      website: https://mattrubin.me/authenticator/
-      source: https://github.com/mattrubin/authenticator
-      app store: https://apps.apple.com/app/authenticator/id766157276
-
-  Jailbreak Tweaks:
-    A-Shields:
-      purpose: Lock apps or CC modules
-      source: https://gitlab.com/Baw-Appie/A-Shields
-      repo: https://repo.co.kr/package/com.rpgfarm.a-shields
-
-    A-Font:
-      purpose: Change your font
-      source: https://gitlab.com/Baw-Appie/A-Font
-      repo: https://repo.co.kr/package/com.rpgfarm.a-font
-
-    NoDNDBanner:
-      purpose: Removes DND banner
-      source: https://github.com/MrGcGamer/NoDNDBanner
-      repo: https://repo.packix.com/package/com.mrgcgamer.nodndbanner
-
-    Choicy:
-      purpose: Advanced tweak configurator
-      source: https://github.com/opa334/Choicy
-      repo: BigBoss
-
-    AppSync Unified:
-      purpose: Install unsigned iOS apps
-      source: https://github.com/akemin-dayo/AppSync
-      download: https://github.com/akemin-dayo/AppSync/releases
-
-    Folded:
-      purpose: Enhance folders
-      source: https://github.com/Thomz07/Folded
-      repo: https://repo.packix.com/package/xyz.burritoz.thomz.folded
-
-    dotto+:
-      purpose: Customize notification dots
-      source: No longer available
-      repo: https://repo.dynastic.co/dotto
-
-    Axon:
-      purpose: Notifications Priority Hub
-      source: https://github.com/Baw-Appie/Axon
-      repo: https://repo.co.kr/package/me.nepeta.axon
-
-    PreferenceOrganizer2:
-      purpose: Organize the iOS Settings app
-      source: https://github.com/akemin-dayo/PreferenceOrganizer2
-      repo: No longer available
-
-    Cr4shed:
-      purpose: A modern crash reporter for iOS
-      source: https://github.com/Muirey03/Cr4shed
-      repo: https://repo.packix.com/package/com.muirey03.cr4shed
-
-    RealCC:
-      purpose: Actually disable wifi from CC in iOS 11
-      source: https://github.com/jakeajames/RealCC
-      repo: BigBoss
-
-    StatusSwitcher:
-      purpose: Enable status bar in iOS app switcher
-      source: https://github.com/iAdam1n/StatusSwitcher
-      repo: BigBoss
-
-    Accent:
-      purpose: Change iOS accent color
-      source: https://github.com/ivancristina/accent
-      repo: BigBoss
-
-    ColoredScrollIndicator:
-      purpose: Color the scroll indicator with a gradient
-      source: https://github.com/LacertosusRepo/Open-Source-Tweaks/tree/master/ColoredScrollIndicator
-      repo: https://repo.twickd.com/
+    Ente Auth:
+      website: https://ente.com/auth/
+      source: https://github.com/ente/ente/tree/main/mobile/apps/auth
+      app store: https://apps.apple.com/app/ente-auth-2fa-authenticator/id6444121398
 ---
 
 # iOS
