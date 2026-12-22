@@ -1,0 +1,19 @@
+name: Report a problem
+description: Report a broken link, a typo, outdated information, or a problem with the site
+labels: [bug]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page or entry
+      description: Where the problem is
+      placeholder: https://awesome-software.d3sox.me/android/ or the name of the entry
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What is wrong and, if you know it, what it should be instead
+    validations:
+      required: true

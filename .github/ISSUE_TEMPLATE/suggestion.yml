@@ -1,0 +1,58 @@
+name: Suggest software
+description: Suggest software you use that could belong on the list
+title: "Suggestion: "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is a personal list of software I use and recommend. It is not a place to promote projects.
+
+        Suggestions from people who make, maintain, or work on the software, or who were asked to post it, will be closed without review.
+  - type: checkboxes
+    id: affiliation
+    attributes:
+      label: Affiliation
+      options:
+        - label: I don't make, maintain, or work on this software, and nobody asked or paid me to suggest it.
+          required: true
+        - label: I use this software myself.
+          required: true
+        - label: I checked that the software isn't on the list yet.
+          required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: Website or source code repository
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      description: Where on the list it would fit
+      multiple: true
+      options:
+        - Cross-platform desktop
+        - Windows
+        - macOS
+        - Linux
+        - Android
+        - iOS
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why do you use it?
+      description: What you use it for, how long you've used it, and what it does better than the alternatives
+    validations:
+      required: true
