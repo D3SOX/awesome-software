@@ -192,7 +192,7 @@ apps:
       website: https://retromusic.app/
       source: https://github.com/RetroMusicPlayer/RetroMusicPlayer
       google play: https://play.google.com/store/apps/details?id=code.name.monkey.retromusic
-      apk: https://github.com/h4h13/RetroMusicPlayer/releases
+      apk: https://github.com/RetroMusicPlayer/RetroMusicPlayer/releases
 
     Phonograph Plus:
       source: https://github.com/chr56/Phonograph_Plus
@@ -294,7 +294,7 @@ apps:
   Sync to PC:
     KDE Connect:
       website: https://kdeconnect.kde.org/
-      source: https://invent.kde.org/kde/kdeconnect-kde
+      source: https://invent.kde.org/network/kdeconnect-kde
       f-droid: https://f-droid.org/packages/org.kde.kdeconnect_tp/
       google play: https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp
 
@@ -448,7 +448,7 @@ apps:
 
   RSS reader:
     Feeder:
-      source: https://gitlab.com/spacecowboy/Feeder
+      source: https://github.com/spacecowboy/Feeder
       f-droid: https://f-droid.org/packages/com.nononsenseapps.feeder/
       google play: https://play.google.com/store/apps/details?id=com.nononsenseapps.feeder.play
 

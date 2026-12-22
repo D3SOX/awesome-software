@@ -12,7 +12,7 @@ apps:
       download: https://github.com/imputnet/helium#downloads
 
     ungoogled-chromium:
-      source: https://github.com/Eloston/ungoogled-chromium
+      source: https://github.com/ungoogled-software/ungoogled-chromium
       download: https://ungoogled-software.github.io/ungoogled-chromium-binaries/
 
     Brave:
@@ -92,7 +92,7 @@ apps:
   Sync to PC:
     KDE Connect:
       website: https://kdeconnect.kde.org/
-      source: https://invent.kde.org/kde/kdeconnect-kde
+      source: https://invent.kde.org/network/kdeconnect-kde
       download: https://kdeconnect.kde.org/download.html
 
   File sharing:
@@ -122,7 +122,7 @@ apps:
   Video Editor:
     Kdenlive:
       website: https://kdenlive.org/
-      source: https://invent.kde.org/kde/kdenlive
+      source: https://invent.kde.org/multimedia/kdenlive
       download: https://kdenlive.org/download/
 
     FilmCraft:
@@ -246,7 +246,7 @@ apps:
   PDF Reader:
     Okular:
       website: https://okular.kde.org/
-      source: https://invent.kde.org/kde/okular
+      source: https://invent.kde.org/graphics/okular
       download: https://okular.kde.org/download.php
 
   PDF Tools:
@@ -284,7 +284,7 @@ apps:
   Advanced Text Editor:
     Kate:
       website: https://kate-editor.org/
-      source: https://invent.kde.org/kde/kate
+      source: https://invent.kde.org/utilities/kate
       download: https://kate-editor.org/get-it/
 
     Zed:

@@ -102,7 +102,7 @@ apps:
   2FA app:
     Tofu:
       website: https://www.tofuauth.com/
-      source: https://github.com/calleluks/Tofu
+      source: https://github.com/iKenndac/Tofu
       app store: https://apps.apple.com/app/tofu-authenticator/id1082229305
 
     Ente Auth:

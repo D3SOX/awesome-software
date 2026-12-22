@@ -29,7 +29,7 @@ apps:
 
     Scoop:
       website: https://scoop.sh/
-      source: https://github.com/lukesampson/scoop
+      source: https://github.com/ScoopInstaller/Scoop
       download: https://scoop.sh/#installs-in-seconds
 
   PDF Reader:
