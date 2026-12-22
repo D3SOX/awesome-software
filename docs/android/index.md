@@ -212,7 +212,7 @@ apps:
 
   SMS:
     Fossify Messages:
-      website: https://qklabs.com/
+      website: https://www.fossify.org/
       source: https://github.com/FossifyOrg/Messages
       f-droid: https://f-droid.org/packages/org.fossify.messages/
       google play: https://play.google.com/store/apps/details?id=org.fossify.messages
@@ -301,7 +301,7 @@ apps:
 
   Gallery:
     Fossify Gallery:
-      website: https://qklabs.com/
+      website: https://www.fossify.org/
       source: https://github.com/FossifyOrg/Gallery
       f-droid: https://f-droid.org/packages/org.fossify.gallery/
       google play: https://play.google.com/store/apps/details?id=org.fossify.gallery
