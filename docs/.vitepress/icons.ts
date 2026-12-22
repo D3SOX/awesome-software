@@ -74,7 +74,6 @@ const categoryIcons: Record<string, LucideName> = {
     'Debloater': 'Eraser',
     'Disk Space Analyzer': 'HardDrive',
     'Download Manager': 'Download',
-    'Duplicate Contacts Remover': 'UserX',
     'Email Client': 'Mail',
     'File Manager': 'Folder',
     'File sharing': 'Share2',

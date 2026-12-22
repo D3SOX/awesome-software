@@ -100,10 +100,6 @@ apps:
       f-droid: https://f-droid.org/app/com.etesync.syncadapter
       google play: https://play.google.com/store/apps/details?id=com.etesync.syncadapter
 
-  Duplicate Contacts Remover:
-    Duplicate Contacts Remover:
-      google play: https://play.google.com/store/apps/details?id=com.r4sh33d.duplicatecontactsremover
-
   Weather:
     Breezy Weather:
       source: https://github.com/breezy-weather/breezy-weather
