@@ -35,34 +35,6 @@ apps:
       source: https://github.com/gorhill/uBlock
       download: https://github.com/gorhill/uBlock/#installation
 
-  Browser Extensions:
-    SponsorBlock:
-      purpose: Skip sponsor segments in YouTube videos
-      website: https://sponsor.ajay.app/
-      source: https://github.com/ajayyy/SponsorBlock
-
-    DeArrow:
-      purpose: Better titles and thumbnails on YouTube
-      website: https://dearrow.ajay.app/
-      source: https://github.com/ajayyy/DeArrow
-
-    Dark Reader:
-      purpose: Dark mode for every website
-      website: https://darkreader.org/
-      source: https://github.com/darkreader/darkreader
-
-    Violentmonkey:
-      purpose: Userscript manager
-      website: https://violentmonkey.github.io/
-      source: https://github.com/violentmonkey/violentmonkey
-      download: https://violentmonkey.github.io/get-it/
-
-    LibRedirect:
-      purpose: Redirect popular sites to privacy-friendly frontends
-      website: https://libredirect.codeberg.page/
-      source: https://github.com/libredirect/browser_extension
-      download: https://github.com/libredirect/browser_extension/releases
-
   Password Manager:
     Bitwarden:
       website: https://bitwarden.com/
@@ -385,11 +357,51 @@ apps:
       source: https://github.com/ONLYOFFICE/DesktopEditors
       download: https://www.onlyoffice.com/download-desktop.aspx
 
+  Grammar Checker:
+    LanguageTool:
+      purpose: Can run locally, but uses the cloud by default
+      website: https://languagetool.org/
+      source: https://github.com/languagetool-org/languagetool
+      download: https://dev.languagetool.org/http-server
+
   Database Client:
     HeidiSQL:
       website: https://www.heidisql.com/
       source: https://github.com/HeidiSQL/HeidiSQL
       download: https://www.heidisql.com/download.php
+
+  Browser Extensions:
+    SponsorBlock:
+      purpose: Skip sponsor segments in YouTube videos
+      website: https://sponsor.ajay.app/
+      source: https://github.com/ajayyy/SponsorBlock
+
+    DeArrow:
+      purpose: Better titles and thumbnails on YouTube
+      website: https://dearrow.ajay.app/
+      source: https://github.com/ajayyy/DeArrow
+
+    Dark Reader:
+      purpose: Dark mode for every website
+      website: https://darkreader.org/
+      source: https://github.com/darkreader/darkreader
+
+    Violentmonkey:
+      purpose: Userscript manager
+      website: https://violentmonkey.github.io/
+      source: https://github.com/violentmonkey/violentmonkey
+      download: https://violentmonkey.github.io/get-it/
+
+    LibRedirect:
+      purpose: Redirect popular sites to privacy-friendly frontends
+      website: https://libredirect.codeberg.page/
+      source: https://github.com/libredirect/browser_extension
+      download: https://github.com/libredirect/browser_extension/releases
+
+    Sidebery:
+      purpose: Vertical tabs and bookmarks in the Firefox sidebar
+      source: https://github.com/mbnuqw/sidebery
+      download: https://addons.mozilla.org/firefox/addon/sidebery/
 
   Terminal Tools:
     btop:
@@ -417,6 +429,11 @@ apps:
       purpose: Simpler and faster find
       source: https://github.com/sharkdp/fd
       download: https://github.com/sharkdp/fd#installation
+
+    ripgrep:
+      purpose: Search for text in files
+      source: https://github.com/BurntSushi/ripgrep
+      download: https://github.com/BurntSushi/ripgrep#installation
 
     fzf:
       purpose: Fuzzy finder

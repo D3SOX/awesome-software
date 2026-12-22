@@ -89,6 +89,7 @@ const categoryIcons: Record<string, LucideName> = {
     'Git Client': 'GitBranch',
     'GPU Control': 'Gpu',
     'GPU Monitoring': 'Activity',
+    'Grammar Checker': 'SpellCheck',
     'Image and Video Tools': 'WandSparkles',
     'Image Editor': 'ImagePlus',
     'Image Viewer': 'Image',

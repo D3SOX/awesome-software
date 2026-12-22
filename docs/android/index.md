@@ -142,6 +142,12 @@ apps:
       source: https://github.com/PimpinPumpkin/Vela
       apk: https://github.com/PimpinPumpkin/Vela/releases
 
+    GeoShare:
+      purpose: Open map links in other map apps
+      source: https://github.com/jakubvalenta/geoshare
+      f-droid: https://f-droid.org/packages/page.ooooo.geoshare/
+      apk: https://github.com/jakubvalenta/geoshare/releases
+
   Public Transport:
     Öffi:
       website: https://oeffi.schildbach.de/
