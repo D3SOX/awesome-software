@@ -78,6 +78,7 @@ const categoryIcons: Record<string, LucideName> = {
     'Encryption': 'LockKeyhole',
     'File Manager': 'Folder',
     'File sharing': 'Share2',
+    'File Sync': 'FolderSync',
     'Firewall': 'BrickWall',
     'Gallery': 'Images',
     'Game Streaming': 'Cast',

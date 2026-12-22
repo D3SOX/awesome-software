@@ -112,10 +112,6 @@ apps:
       f-droid: https://github.com/breezy-weather/fdroid-repo
       apk: https://github.com/breezy-weather/breezy-weather/releases
 
-    Forecastie:
-      source: https://github.com/martykan/forecastie
-      f-droid: https://f-droid.org/packages/cz.martykan.forecastie/
-
   QR/Barcode Scanner:
     Barcode Scanner:
       source: https://gitlab.com/Atharok/BarcodeScanner
@@ -252,12 +248,6 @@ apps:
       source: https://github.com/standardnotes/app
       apk: https://github.com/standardnotes/app/releases
       google play: https://play.google.com/store/apps/details?id=com.standardnotes
-
-    Simplenote:
-      website: https://simplenote.com/
-      source: https://github.com/Automattic/simplenote-android
-      apk: https://github.com/Automattic/simplenote-android/releases
-      google play: https://play.google.com/store/apps/details?id=com.automattic.simplenote
 
     Joplin:
       website: https://joplinapp.org/

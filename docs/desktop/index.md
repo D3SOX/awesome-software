@@ -114,11 +114,6 @@ apps:
       source: https://github.com/standardnotes/app
       download: https://standardnotes.com/download
 
-    Simplenote:
-      website: https://simplenote.com/
-      source: https://github.com/Automattic/simplenote-electron
-      download: https://simplenote.com/#available-on-all-your-devices
-
     Joplin:
       website: https://joplinapp.org/
       source: https://github.com/laurent22/joplin
@@ -162,6 +157,13 @@ apps:
       website: https://localsend.org/
       source: https://github.com/localsend/localsend
       download: https://localsend.org/download
+
+  File Sync:
+    FreeFileSync:
+      purpose: Compare and sync folders
+      website: https://freefilesync.org/
+      source: https://github.com/hkneptune/FreeFileSync
+      download: https://freefilesync.org/download.php
 
   Remote Desktop Client:
     RustDesk:

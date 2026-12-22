@@ -39,11 +39,6 @@ apps:
       source: https://github.com/standardnotes/app
       app store: https://apps.apple.com/app/standard-notes/id1285392450
 
-    Simplenote:
-      website: https://simplenote.com/
-      source: https://github.com/Automattic/simplenote-ios
-      app store: https://apps.apple.com/app/simplenote/id289429962
-
     Joplin:
       website: https://joplinapp.org/
       source: https://github.com/laurent22/joplin
@@ -54,6 +49,12 @@ apps:
       website: https://kdeconnect.kde.org/
       source: https://invent.kde.org/network/kdeconnect-ios
       app store: https://apps.apple.com/app/kde-connect/id1580245991
+
+  File sharing:
+    LocalSend:
+      website: https://localsend.org/
+      source: https://github.com/localsend/localsend
+      app store: https://apps.apple.com/app/localsend/id1661733229
 
   Messenger:
     Signal:
