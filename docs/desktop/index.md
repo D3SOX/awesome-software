@@ -394,7 +394,7 @@ apps:
 
     LibRedirect:
       purpose: Redirect popular sites to privacy-friendly frontends
-      website: https://libredirect.codeberg.page/
+      website: https://libredirect.manerakai.com/
       source: https://github.com/libredirect/browser_extension
       download: https://github.com/libredirect/browser_extension/releases
 
