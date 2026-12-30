@@ -1,0 +1,31 @@
+name: Close issues without a form
+
+# Issues created through the API or gh skip the issue forms, so close those that don't match one
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  issues: write
+
+jobs:
+  close:
+    # The headings are field labels from .github/ISSUE_TEMPLATE, so keep them in sync
+    if: >-
+      ${{
+        !contains(fromJSON('["OWNER", "MEMBER", "COLLABORATOR"]'), github.event.issue.author_association)
+        && !(contains(github.event.issue.body, '### Affiliation') && contains(github.event.issue.body, '### Why do you use it?'))
+        && !(contains(github.event.issue.body, '### Page or entry') && contains(github.event.issue.body, '### Problem'))
+      }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Close issue
+        run: gh issue close "$NUMBER" --reason "not planned" --comment "$COMMENT"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          NUMBER: ${{ github.event.issue.number }}
+          COMMENT: >-
+            This issue was closed automatically because it doesn't use one of the issue forms.
+            Please [open a new one with a form](${{ github.server_url }}/${{ github.repository }}/issues/new/choose).

@@ -1,3 +1,4 @@
+# .github/workflows/issue-form-check.yml checks for some of the labels below, so update it when renaming them
 name: Suggest software
 description: Suggest software you use that could belong on the list
 title: "Suggestion: "
